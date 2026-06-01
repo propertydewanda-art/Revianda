@@ -1,0 +1,6 @@
+{
+  "name": "Dewanda Property",
+  "description": "Website agen properti modern dan premium untuk Dewanda Property, membantu Anda menemukan hunian impian dengan program DP 0%.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
